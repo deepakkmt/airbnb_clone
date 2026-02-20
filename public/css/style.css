@@ -1,0 +1,108 @@
+
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+}
+
+.container{
+    flex: 1;
+}
+.form-container {
+    transform: scale(0.8); /* 80% size (you can change it) */
+    transform-origin: top center;
+}
+
+
+.navbar{
+    height: 5rem;
+    background-color: white;
+    
+}
+
+.nav-link{
+    color: #222222;
+}
+.fa-compass{
+    color: #fe242f;
+}
+
+
+/* footer styling */
+.f-info{
+    text-align: center;
+    height: 8rem;
+    background-color: #ebebeb;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+    width: 100%;
+    
+    
+}
+.f-info-links a{
+    text-decoration: none;
+    color: #222222;
+     width: 100%;
+}
+.f-info-links a:hover{
+    text-decoration: underline;
+
+}
+.f-info-links, .f-info-socials,.f-info-brand{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.f-info-socials i{
+    font-size: 1rem;
+    margin-right: 1.2rem;
+    
+
+}
+
+/* card styling */
+.card{
+    border: none !important;
+    
+}
+.card-body{
+    padding: 0 !important;
+    font-size: small !important;
+}
+.card-text{
+    margin: 0 !important;
+}
+
+.card-img-top{
+    
+    border-radius : 1.5rem !important;
+    height: 14rem;
+}
+
+.listing-card{
+    text-decoration: none;
+}
+.card-img-overlay{
+    opacity: 0 ;
+}
+.card-img-overlay:hover{
+    opacity: 0.2 ;
+    background-color: white;
+}
+.btn{
+    background-color: #fe242f !important;
+    border: none !important;
+    color: white !important;
+}
+/* .show-image{
+    width: 500px !important;
+} */
